@@ -1,0 +1,17 @@
+C:\Users\mmatic24\source\repos\nonogram\nonogram\bin\Debug\net8.0-windows\nonogram.exe
+C:\Users\mmatic24\source\repos\nonogram\nonogram\bin\Debug\net8.0-windows\nonogram.deps.json
+C:\Users\mmatic24\source\repos\nonogram\nonogram\bin\Debug\net8.0-windows\nonogram.runtimeconfig.json
+C:\Users\mmatic24\source\repos\nonogram\nonogram\bin\Debug\net8.0-windows\nonogram.dll
+C:\Users\mmatic24\source\repos\nonogram\nonogram\bin\Debug\net8.0-windows\nonogram.pdb
+C:\Users\mmatic24\source\repos\nonogram\nonogram\obj\Debug\net8.0-windows\nonogram.Form1.resources
+C:\Users\mmatic24\source\repos\nonogram\nonogram\obj\Debug\net8.0-windows\nonogram.csproj.GenerateResource.cache
+C:\Users\mmatic24\source\repos\nonogram\nonogram\obj\Debug\net8.0-windows\nonogram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mmatic24\source\repos\nonogram\nonogram\obj\Debug\net8.0-windows\nonogram.AssemblyInfoInputs.cache
+C:\Users\mmatic24\source\repos\nonogram\nonogram\obj\Debug\net8.0-windows\nonogram.AssemblyInfo.cs
+C:\Users\mmatic24\source\repos\nonogram\nonogram\obj\Debug\net8.0-windows\nonogram.csproj.CoreCompileInputs.cache
+C:\Users\mmatic24\source\repos\nonogram\nonogram\obj\Debug\net8.0-windows\nonogram.dll
+C:\Users\mmatic24\source\repos\nonogram\nonogram\obj\Debug\net8.0-windows\refint\nonogram.dll
+C:\Users\mmatic24\source\repos\nonogram\nonogram\obj\Debug\net8.0-windows\nonogram.pdb
+C:\Users\mmatic24\source\repos\nonogram\nonogram\obj\Debug\net8.0-windows\nonogram.genruntimeconfig.cache
+C:\Users\mmatic24\source\repos\nonogram\nonogram\obj\Debug\net8.0-windows\ref\nonogram.dll
+C:\Users\mmatic24\source\repos\nonogram\nonogram\obj\Debug\net8.0-windows\nonogram.Properties.Resources.resources
